@@ -4,6 +4,11 @@
   "version": "0.0.1",
   "description": "BulkShot — bulk AI image generation queue for ChatGPT and Gemini, right inside your browser.",
   "author": "suryansh2846code",
+  "homepage": "https://bulkshot.suryanshdev.xyz",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/suryansh2846code/bulkshot.git"
+  },
   "scripts": {
     "dev": "plasmo dev",
     "build": "plasmo build",

@@ -307,6 +307,13 @@ Vrikshasana`}
                       {useChatgpt && useGemini ? 'Jobs split across both. Workers = parallel tabs.' : 'Jobs run on the checked provider. Workers = parallel tabs.'}
                     </p>
                     {label('PROMPT TEMPLATE — USE {} FOR THE JOB NAME')}
+                    <div style={{ display: 'flex', alignItems: 'center', gap: 10, padding: '10px 12px', marginBottom: 10, border: `2px solid ${accent}`, borderRadius: 8, background: th.inset }}>
+                      <span style={{ fontSize: 20, lineHeight: 1 }}>⚠️</span>
+                      <div style={{ fontFamily: MONO, fontSize: 12, fontWeight: 800, color: th.ink, lineHeight: 1.5 }}>
+                        Use CURLY BRACES <span style={{ color: accent }}>{'{ }'}</span> for the placeholder — e.g. <span style={{ color: accent }}>{'{}'}</span> or <span style={{ color: accent }}>{'{pose}'}</span>.
+                        <div style={{ fontWeight: 700, color: th.sub, marginTop: 2 }}>Square [ ] or angle &lt; &gt; brackets are NOT replaced.</div>
+                      </div>
+                    </div>
                     <textarea spellCheck={false} value={localTemplate}
                       onChange={(e) => { setLocalTemplate(e.target.value); updateSettings({ promptTemplate: e.target.value }); }}
                       style={{ ...insetBox, width: '100%', height: 132, resize: 'none', padding: 12, fontSize: 12, lineHeight: 1.6, outline: 'none', boxSizing: 'border-box' }} />

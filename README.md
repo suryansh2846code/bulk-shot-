@@ -49,8 +49,8 @@ The extension isn't on the Chrome Web Store — it's open source, so you build a
 it yourself:
 
 ```bash
-git clone https://github.com/suryansh2846code/bulk-shot-.git
-cd bulk-shot-
+git clone https://github.com/suryansh2846code/bulkshot.git
+cd bulkshot
 npm install
 npm run build
 ```
@@ -126,6 +126,16 @@ npm run build   # production build -> build/chrome-mv3-prod
 A static landing page lives in [`landing/`](landing/index.html) (no build step).
 To publish it with **GitHub Pages**: repo *Settings → Pages → Deploy from branch
 `main`*, folder `/landing`.
+
+## Repo presence (GitHub About)
+
+Suggested description (repo About is currently empty):
+
+> Bulk AI image generation queue for ChatGPT and Gemini — Chrome extension, no API keys.
+
+Suggested topics: `chrome-extension`, `plasmo`, `typescript`, `ai`, `chatgpt`, `gemini`, `image-generation`
+
+Homepage to set in About: `https://bulkshot.suryanshdev.xyz`
 
 ## License
 
